@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" shape-rendering="crispEdges" role="img" aria-label="A glowing lantern">
+  <style>
+    @keyframes glow { 0%, 100% { opacity: .1 } 50% { opacity: .55 } }
+    .glow { animation: glow 4s ease-in-out infinite }
+    @media (prefers-reduced-motion: reduce) { .glow { animation: none; opacity: .24 } }
+  </style>
+  <path class="glow" fill="#f9b855" d="M7 5h10v2h3v13h-3v2H7v-2H4V7h3z"/>
+  <path fill="#25394a" d="M10 1h4v1h2v5h2v2h1v2h-2v8h1v2h-1v1H7v-1H6v-2h1v-8H5V9h1V7h2V2h2zm0 2v4h4V3z"/>
+  <path fill="#a87646" d="M8 8h8v1H8zm0 11h8v1H8z"/>
+  <path fill="#d58e45" d="M9 10h6v8H9z"/>
+  <path fill="#f9ce75" d="M10 11h4v6h-4z"/>
+  <path fill="#fff1b9" d="M11 13h2v4h-2z"/>
+</svg>
