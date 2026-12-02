@@ -1,45 +1,45 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f8f3e8">
-  <meta name="description" content="推荐系统研究实现、论文检索工具与 AI 智能体项目。">
-  <title>项目手册 · unhappyh2</title>
+  <meta name="description" content="Research code for recommender systems, tools for reading papers, and an AI agent runtime by unhappyh2.">
+  <title>Project notebook · unhappyh2</title>
   <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-  <a class="skip" href="#main">跳到正文</a>
+  <a class="skip" href="#main">Skip to content</a>
   <header class="top wrap">
-    <a class="brand" href="../" aria-label="unhappyh2 主页">unhappyh2</a>
-    <nav aria-label="主导航">
-      <a href="../">主页</a>
-      <a href="../projects/" aria-current="page">项目</a>
+    <a class="brand" href="../" aria-label="unhappyh2 home">unhappyh2</a>
+    <nav aria-label="Main navigation">
+      <a href="../">Home</a>
+      <a href="../projects/" aria-current="page">Projects</a>
       <a class="github" href="https://github.com/unhappyh2">GitHub</a>
     </nav>
   </header>
   <main class="wrap" id="main">
     <div class="archive-intro">
-      <div><h1>项目手册</h1>
-      <p>这里收着我的研究实现，以及为读论文、做实验写下的工具。</p></div>
-      <figure><img class="print" src="../assets/field.webp" width="1440" height="480" alt="靛蓝与金黄的高地麦田里，一位收割者独自弯腰劳作。"><figcaption lang="en">“The music in my heart I bore,” <span>— William Wordsworth</span></figcaption></figure>
+      <div><h1>Project notebook</h1>
+      <p>Here’s the code behind my research, along with tools I’ve written to read papers and run experiments.</p></div>
+      <figure><img class="print" src="../assets/field.webp" width="1440" height="480" alt="A lone reaper bends over the grain in a Highland field of indigo and gold."><figcaption lang="en">“The music in my heart I bore,” <span>— William Wordsworth</span></figcaption></figure>
     </div>
-    <section class="records" aria-label="项目列表">
+    <section class="records" aria-label="Project list">
       <article class="record">
-        <div><span class="category">推荐系统</span><h2>WCF</h2><p class="stack">Python · RecBole</p></div>
-        <div><p>从用户与物品的交互记录出发，研究协同过滤中的偏好重建。模型用关系引导 Weibull 路径，通过 Transformer 解读中间状态，再结合图传播重建偏好。</p><div class="links"><a href="https://github.com/unhappyh2/WCF" aria-label="查看 WCF 源码">查看源码</a><a href="https://doi.org/10.1016/j.eswa.2026.134787">阅读论文</a></div></div>
+        <div><span class="category">Recommender systems</span><h2>WCF</h2><p class="stack">Python · RecBole</p></div>
+        <div><p>WCF reconstructs user preferences from interactions with items. It follows relation-guided Weibull paths, uses a Transformer to interpret intermediate states, and applies graph propagation during reconstruction.</p><div class="links"><a href="https://github.com/unhappyh2/WCF" aria-label="View source for WCF">View source</a><a href="https://doi.org/10.1016/j.eswa.2026.134787">Read the paper</a></div></div>
       </article>
       <article class="record">
-        <div><span class="category">论文检索</span><h2>RAGAgent</h2><p class="stack">Python · FastAPI · React</p></div>
-        <div><p>把论文导入本地知识库后，可以围绕论文提问、检索相关段落，也可以从 arXiv 搜索和导入文献。后端串联论文解析、分块、向量检索与回答生成。</p><div class="links"><a href="https://github.com/unhappyh2/RAGAgent" aria-label="查看 RAGAgent 源码">查看源码</a></div></div>
+        <div><span class="category">Paper retrieval</span><h2>RAGAgent</h2><p class="stack">Python · FastAPI · React</p></div>
+        <div><p>Import papers into a local library, ask questions, and find the passages behind the answers. RAGAgent parses papers, splits them into passages, and retrieves relevant text using vector search. You can also find and import papers from arXiv.</p><div class="links"><a href="https://github.com/unhappyh2/RAGAgent" aria-label="View source for RAGAgent">View source</a></div></div>
       </article>
       <article class="record">
-        <div><span class="category">文献助手</span><h2>PaperAssistant</h2><p class="stack">Python · LangGraph</p></div>
-        <div><p>一个以本地文献为起点的科研助手。设计从一个具体问题出发，先查已有论文，在需要扩展阅读时由使用者决定搜索和导入哪些 arXiv 文献，最后回到有出处的回答。</p><div class="links"><a href="https://github.com/unhappyh2/PaperAssistant" aria-label="查看 PaperAssistant 源码">查看源码</a></div></div>
+        <div><span class="category">Research assistant</span><h2>PaperAssistant</h2><p class="stack">Python · LangGraph</p></div>
+        <div><p>PaperAssistant starts with a question and searches the papers you already have. If you need more evidence, you choose whether to search arXiv and which papers to import. The assistant then answers with references you can follow.</p><div class="links"><a href="https://github.com/unhappyh2/PaperAssistant" aria-label="View source for PaperAssistant">View source</a></div></div>
       </article>
       <article class="record">
-        <div><span class="category">智能体运行时</span><h2>flowerClaw</h2><p class="stack">C++17 · SQLite · WebSocket</p></div>
-        <div><p>用 C++ 实现智能体的多步执行循环。服务端把模型推理、工具调用与观察结果串联起来，支持保存会话、恢复任务，并对执行轮数和工具调用设置预算。</p><div class="links"><a href="https://github.com/unhappyh2/flowerClaw" aria-label="查看 flowerClaw 源码">查看源码</a></div></div>
+        <div><span class="category">Agent runtime</span><h2>flowerClaw</h2><p class="stack">C++17 · SQLite · WebSocket</p></div>
+        <div><p>A C++ runtime for agents that work through tasks in steps. The server passes tool results back to the model so it can choose what to do next. It saves sessions, resumes tasks, and lets you set limits on rounds and tool calls.</p><div class="links"><a href="https://github.com/unhappyh2/flowerClaw" aria-label="View source for flowerClaw">View source</a></div></div>
       </article>
     </section>
   </main>
