@@ -4,45 +4,42 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f8f3e8">
-  <meta name="description" content="Research code for recommender systems, tools for reading papers, and an AI agent runtime by unhappyh2.">
-  <title>Project notebook · unhappyh2</title>
-  <link rel="stylesheet" href="../style.css">
+  <meta name="description" content="A brief index of research code and reading tools by unhappyh2.">
+  <title>Work · unhappyh2</title>
+  <link rel="stylesheet" href="/style.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="top wrap">
-    <a class="brand" href="../" aria-label="unhappyh2 home">unhappyh2</a>
+    <a class="brand" href="/" aria-label="unhappyh2 home">unhappyh2</a>
     <nav aria-label="Main navigation">
-      <a href="../">Home</a>
-      <a href="../projects/" aria-current="page">Projects</a>
-      <a class="github" href="https://github.com/unhappyh2">GitHub</a>
+        <a href="/notebook/">Notebook</a>
+        <a href="/asides/">Asides</a>
+        <a href="/projects/" aria-current="page">Work</a>
+        <a href="/about/">About</a>
     </nav>
   </header>
   <main class="wrap" id="main">
-    <div class="archive-intro">
-      <div><h1>Project notebook</h1>
-      <p>Here’s the code behind my research, along with tools I’ve written to read papers and run experiments.</p></div>
-      <figure><img class="print" src="../assets/field.webp" width="1440" height="480" alt="A lone reaper bends over the grain in a Highland field of indigo and gold."><figcaption lang="en">“The music in my heart I bore,” <span>— William Wordsworth</span></figcaption></figure>
-    </div>
+    <header class="sheet-heading"><h1>Work</h1><p>Research code and tools I’ve written for reading papers.</p></header>
     <section class="records" aria-label="Project list">
       <article class="record">
-        <div><span class="category">Recommender systems</span><h2>WCF</h2><p class="stack">Python · RecBole</p></div>
-        <div><p>WCF reconstructs user preferences from interactions with items. It follows relation-guided Weibull paths, uses a Transformer to interpret intermediate states, and applies graph propagation during reconstruction.</p><div class="links"><a href="https://github.com/unhappyh2/WCF" aria-label="View source for WCF">View source</a><a href="https://doi.org/10.1016/j.eswa.2026.134787">Read the paper</a></div></div>
+        <h2>WCF</h2>
+        <div><p>A recommender model that learns preferences from the relationships between users and items.</p><div class="links"><a href="https://github.com/unhappyh2/WCF" aria-label="View source for WCF">View source</a><a href="https://doi.org/10.1016/j.eswa.2026.134787">Read the paper</a></div></div>
       </article>
       <article class="record">
-        <div><span class="category">Paper retrieval</span><h2>RAGAgent</h2><p class="stack">Python · FastAPI · React</p></div>
-        <div><p>Import papers into a local library, ask questions, and find the passages behind the answers. RAGAgent parses papers, splits them into passages, and retrieves relevant text using vector search. You can also find and import papers from arXiv.</p><div class="links"><a href="https://github.com/unhappyh2/RAGAgent" aria-label="View source for RAGAgent">View source</a></div></div>
+        <h2>RAGAgent</h2>
+        <div><p>Search arXiv and ask questions about passages in your local paper collection.</p><div class="links"><a href="https://github.com/unhappyh2/RAGAgent" aria-label="View source for RAGAgent">View source</a></div></div>
       </article>
       <article class="record">
-        <div><span class="category">Research assistant</span><h2>PaperAssistant</h2><p class="stack">Python · LangGraph</p></div>
-        <div><p>PaperAssistant starts with a question and searches the papers you already have. If you need more evidence, you choose whether to search arXiv and which papers to import. The assistant then answers with references you can follow.</p><div class="links"><a href="https://github.com/unhappyh2/PaperAssistant" aria-label="View source for PaperAssistant">View source</a></div></div>
+        <h2>PaperAssistant</h2>
+        <div><p>Start with a research question, choose the papers to consult, and trace each answer to its sources.</p><div class="links"><a href="https://github.com/unhappyh2/PaperAssistant" aria-label="View source for PaperAssistant">View source</a></div></div>
       </article>
       <article class="record">
-        <div><span class="category">Agent runtime</span><h2>flowerClaw</h2><p class="stack">C++17 · SQLite · WebSocket</p></div>
-        <div><p>A C++ runtime for agents that work through tasks in steps. The server passes tool results back to the model so it can choose what to do next. It saves sessions, resumes tasks, and lets you set limits on rounds and tool calls.</p><div class="links"><a href="https://github.com/unhappyh2/flowerClaw" aria-label="View source for flowerClaw">View source</a></div></div>
+        <h2>flowerClaw</h2>
+        <div><p>A C++ runtime that lets AI agents call tools and resume work across sessions.</p><div class="links"><a href="https://github.com/unhappyh2/flowerClaw" aria-label="View source for flowerClaw">View source</a></div></div>
       </article>
     </section>
   </main>
-  <footer class="wrap"><span>© unhappyh2</span><i lang="en">After the Sound</i></footer>
+  <footer class="wrap"><a href="/">© unhappyh2</a><i>After the Sound</i><a href="https://github.com/unhappyh2">GitHub</a></footer>
 </body>
 </html>
