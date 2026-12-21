@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f8f3e8">
+  <meta name="theme-color" content="#fbfcfe">
   <meta name="description" content="A brief index of research code and reading tools by unhappyh2.">
   <title>Work · unhappyh2</title>
   <link rel="stylesheet" href="/style.css">
@@ -11,35 +11,80 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="top wrap">
-    <a class="brand" href="/" aria-label="unhappyh2 home">unhappyh2</a>
+    <a class="brand" href="/" aria-label="unhappyh2 home"><span class="ripple" aria-hidden="true"></span>unhappyh2</a>
     <nav aria-label="Main navigation">
-        <a href="/notebook/">Notebook</a>
-        <a href="/asides/">Asides</a>
-        <a href="/projects/" aria-current="page">Work</a>
-        <a href="/about/">About</a>
+      <a href="/notebook/">Notebook</a>
+      <a href="/asides/">Asides</a>
+      <a href="/projects/" aria-current="page">Work</a>
+      <a href="/about/">About</a>
+      <a class="github" href="https://github.com/unhappyh2">GitHub <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
-  <main class="wrap" id="main">
-    <header class="sheet-heading"><h1>Work</h1><p>Research code and tools I’ve written for reading papers.</p></header>
+  <main class="wrap" id="main" tabindex="-1">
+    <header class="sheet-heading">
+      <h1>Work</h1>
+      <p>Research code and tools I’ve written for reading papers.</p>
+    </header>
     <section class="records" aria-label="Project list">
-      <article class="record">
-        <h2>WCF</h2>
-        <div><p>A recommender model that learns preferences from the relationships between users and items.</p><div class="links"><a href="https://github.com/unhappyh2/WCF" aria-label="View source for WCF">View source</a><a href="https://doi.org/10.1016/j.eswa.2026.134787">Read the paper</a></div></div>
+      <article class="record" id="wcf" tabindex="-1">
+        <div>
+          <p class="subject">Recommendations</p>
+          <h2>WCF</h2>
+        </div>
+        <div>
+          <p>A recommender model that learns preferences from the relationships between users and items.</p>
+          <div class="links">
+            <a href="https://github.com/unhappyh2/WCF" aria-label="View source for WCF">View source</a>
+            <a href="https://doi.org/10.1016/j.eswa.2026.134787">Read the paper</a>
+          </div>
+        </div>
       </article>
-      <article class="record">
-        <h2>RAGAgent</h2>
-        <div><p>Search arXiv and ask questions about passages in your local paper collection.</p><div class="links"><a href="https://github.com/unhappyh2/RAGAgent" aria-label="View source for RAGAgent">View source</a></div></div>
+      <article class="record" id="ragagent" tabindex="-1">
+        <div>
+          <p class="subject">Reading tools</p>
+          <h2>RAGAgent</h2>
+        </div>
+        <div>
+          <p>Search arXiv and ask questions about passages in your local paper collection.</p>
+          <div class="links">
+            <a href="https://github.com/unhappyh2/RAGAgent" aria-label="View source for RAGAgent">View source</a>
+          </div>
+        </div>
       </article>
-      <article class="record">
-        <h2>PaperAssistant</h2>
-        <div><p>Start with a research question, choose the papers to consult, and trace each answer to its sources.</p><div class="links"><a href="https://github.com/unhappyh2/PaperAssistant" aria-label="View source for PaperAssistant">View source</a></div></div>
+      <article class="record" id="paperassistant" tabindex="-1">
+        <div>
+          <p class="subject">Reading tools</p>
+          <h2>PaperAssistant</h2>
+        </div>
+        <div>
+          <p>Start with a research question, choose the papers to consult, and trace each answer to its sources.</p>
+          <div class="links">
+            <a href="https://github.com/unhappyh2/PaperAssistant" aria-label="View source for PaperAssistant">View source</a>
+          </div>
+        </div>
       </article>
-      <article class="record">
-        <h2>flowerClaw</h2>
-        <div><p>A C++ runtime that lets AI agents call tools and resume work across sessions.</p><div class="links"><a href="https://github.com/unhappyh2/flowerClaw" aria-label="View source for flowerClaw">View source</a></div></div>
+      <article class="record" id="flowerclaw" tabindex="-1">
+        <div>
+          <p class="subject">Agent runtime</p>
+          <h2>flowerClaw</h2>
+        </div>
+        <div>
+          <p>A C++ runtime that lets AI agents call tools and resume work across sessions.</p>
+          <div class="links">
+            <a href="https://github.com/unhappyh2/flowerClaw" aria-label="View source for flowerClaw">View source</a>
+          </div>
+        </div>
       </article>
     </section>
+    <nav class="entry-end" aria-label="Related notes">
+      <a href="/notebook/two-readers-one-book/">Two Readers, One Book</a>
+      <a href="/notebook/back-to-the-page/">Back to the Page</a>
+    </nav>
   </main>
-  <footer class="wrap"><a href="/">© unhappyh2</a><i>After the Sound</i><a href="https://github.com/unhappyh2">GitHub</a></footer>
+  <footer class="wrap">
+    <a href="/" aria-label="unhappyh2 home">© unhappyh2</a>
+    <i>After the Sound</i>
+    <a href="https://github.com/unhappyh2">GitHub <span aria-hidden="true">↗</span></a>
+  </footer>
 </body>
 </html>
